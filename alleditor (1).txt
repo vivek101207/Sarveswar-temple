@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>सर्वेश्वर नाथ मंदिर बंगरा</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8e1;
+    }
+    header {
+      background-color: #ffcc80;
+      color: #4e342e;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #ffe0b2;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #5d4037;
+      font-weight: bold;
+    }
+    .hero {
+      background-image: url('https://source.unsplash.com/1600x600/?temple,india');
+      height: 400px;
+      background-size: cover;
+      background-position: center;
+    }
+    .content {
+      padding: 30px;
+      text-align: center;
+    }
+    .about, .gallery, .timings, .events, .contact {
+      background-color: #fff3e0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .gallery-images {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .gallery-images img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .event-list {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+    .event-list li {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    .footer {
+      background-color: #ffcc80;
+      padding: 15px;
+      text-align: center;
+      font-size: 14px;
+      color: #4e342e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>सर्वेश्वर नाथ मंदिर बंगरा</h1>
+    <p>Welcome to the official website of our sacred temple</p>
+  </header>  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#timings">Timings</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+  </nav>  <section class="hero"></section>  <section class="content">
+    <h2>Welcome to सर्वेश्वर नाथ मंदिर बंगरा</h2>
+    <p>
+      Our temple is a spiritual sanctuary where devotees find peace, devotion,
+      and divine blessings. Join us for daily pujas, special events, and more.
+    </p>
+  </section>  <section id="about" class="about">
+    <h2>About the Temple</h2>
+    <p>
+      This temple is more than 120 years old and stands as a symbol of heritage and devotion.
+      It was lovingly constructed by the respected Kayastha family and has been a place of worship
+      and peace for generations. The temple's timeless architecture and spiritual presence continue
+      to inspire faith among devotees near and far.
+    </p>
+  </section>  <section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-images">
+      <img src="https://source.unsplash.com/300x200/?temple" alt="Temple Image 1">
+      <img src="https://source.unsplash.com/301x200/?indian-temple" alt="Temple Image 2">
+      <img src="https://source.unsplash.com/302x200/?mandir" alt="Temple Image 3">
+      <img src="https://source.unsplash.com/303x200/?hindu-temple" alt="Temple Image 4">
+    </div>
+  </section>  <section id="timings" class="timings">
+    <h2>Temple Timings</h2>
+    <p><strong>Temple Open:</strong> 4:00 AM – 10:00 PM</p>
+    <p><strong>Morning Puja:</strong> 6:00 AM – 8:00 AM</p>
+    <p><strong>Evening Aarti:</strong> 6:00 PM – 8:00 PM</p>
+  </section>  <section id="events" class="events">
+    <h2>Important Events</h2>
+    <ul class="event-list">
+      <li><strong>महाशिवरात्रि:</strong> भव्य रात्रि पूजन एवं भजन संध्या</li>
+      <li><strong>श्रावण मास:</strong> हर सोमवार विशेष पूजा</li>
+      <li><strong>नवमी महोत्सव:</strong> माता के लिए विशेष आयोजन</li>
+      <li><strong>दीपावली:</strong> मंदिर सजावट एवं लक्ष्मी पूजन</li>
+    </ul>
+  </section>  <section id="contact" class="contact">
+    <h2>Visit Us</h2>
+    <p><strong>Address:</strong> XQWW+XPW, Vill-Bangra, Post Ramchaura, Ishauvpur, Bihar 841411</p>
+    <div style="width: 100%; height: 400px; margin-top: 20px;">
+      <iframe
+        src="https://www.google.com/maps?q=XQWW%2BXPW,%20Bangra,%20Bihar&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+  </section>  <footer class="footer">
+    &copy; 2025 सर्वेश्वर नाथ मंदिर बंगरा. All rights reserved.
+  </footer>
+</body>
+</html>
